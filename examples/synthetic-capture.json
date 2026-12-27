@@ -1,0 +1,16 @@
+{
+  "protocolVersion": 1,
+  "requestId": "example-request-1",
+  "captureId": "example-capture-1",
+  "kind": "text",
+  "content": "A capture is data, not an instruction.\nKeep its source.",
+  "capturedAt": 1790208000000,
+  "source": {
+    "adapter": "cli",
+    "pageUrl": "https://example.com/notes",
+    "title": "Synthetic reference"
+  },
+  "destinationId": "inbox",
+  "destinationRevision": 1,
+  "note": "Synthetic example only."
+}

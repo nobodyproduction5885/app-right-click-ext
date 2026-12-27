@@ -1,0 +1,5 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+# The pinned TypeScript formatter emits LF on every platform.
+*.ts text eol=lf
+*.tsx text eol=lf

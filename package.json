@@ -1,0 +1,30 @@
+{
+  "name": "app-right-click-ext",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.16.0"
+  },
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "build:extension": "node tools/build.mjs --extension",
+    "build:desktop": "node tools/build-desktop.mjs",
+    "preview": "node tools/preview.mjs",
+    "typecheck": "node tools/typecheck.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "test:database": "node --test tests/database.test.mjs",
+    "test:browser": "python tests/browser_acceptance.py",
+    "verify": "node tools/typecheck.mjs && node tools/build.mjs && node --test tests/*.test.mjs",
+    "native:test": "cargo test --workspace --exclude capture-desktop",
+    "native:check": "cargo check --workspace",
+    "format:check": "node tools/format-typescript.mjs --check && node tools/check-source.mjs",
+    "desktop:dev": "node tools/build.mjs && cd apps/desktop && npx tauri dev",
+    "format": "node tools/format-typescript.mjs",
+    "acceptance:installed": "node tools/acceptance/run.mjs"
+  },
+  "devDependencies": {
+    "typescript": "5.8.3"
+  },
+  "license": "SEE LICENSE IN LICENSE"
+}

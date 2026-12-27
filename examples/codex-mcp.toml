@@ -1,0 +1,5 @@
+# Example only. Requires a compiled executable and an explicitly scoped agent
+# credential created in the native companion. Never place the token here.
+[mcp_servers.nobodyworld_capture]
+command = 'C:\path\to\capture-mcp.exe'
+args = ['--credentials', 'C:\private\capture-agent.json']
