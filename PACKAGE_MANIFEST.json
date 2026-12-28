@@ -26,8 +26,8 @@
     },
     {
       "path": "Cargo.lock",
-      "sha256": "3c09d0e27cbcf4490838d484ab409603986becaafc028cd407901baea786641e",
-      "bytes": 139553
+      "sha256": "071876551f9b9df456ff9d7eda69c4ec330c1d76b6f2eaa94aa4dfe8d431ad7d",
+      "bytes": 131706
     },
     {
       "path": "Cargo.toml",
@@ -71,8 +71,8 @@
     },
     {
       "path": "apps/desktop/src-tauri/Cargo.toml",
-      "sha256": "1e204b4eccaca00607cebdd4c606a20c73134b28a64c74f7bb304c586d285b17",
-      "bytes": 668
+      "sha256": "2cfb7178d356b03191ce4c5130fba0480f0d1832b6afe621078a36728138b85e",
+      "bytes": 677
     },
     {
       "path": "apps/desktop/src-tauri/build.rs",
@@ -191,7 +191,7 @@
     },
     {
       "path": "crates/capture-core/Cargo.toml",
-      "sha256": "2a1b29f917a1144a3139b10236912ad9f79e6cda5564267ae0a89736c116b2b3",
+      "sha256": "1f0a499315ec91abfd673049d82b332adcf434be5fc7f112c6a45b8bce7bff50",
       "bytes": 337
     },
     {
